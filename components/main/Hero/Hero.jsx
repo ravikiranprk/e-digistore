@@ -1,0 +1,14 @@
+export default function Hero() {
+    return (
+        <section className="p-5">
+            <div className="flex flex-col gap-3">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ea nam obcaecati quas tempore facere aliquid adipisci debitis inventore similique animi rem voluptatum, omnis, totam recusandae porro nostrum neque eius sunt, laboriosam quasi deleniti. Voluptatum qui ex officiis? Fugit voluptates cupiditate nulla doloribus accusamus reprehenderit delectus odit corrupti a earum nobis molestiae perferendis dignissimos, corporis debitis officiis obcaecati libero necessitatibus quisquam natus unde. Doloribus fugit nulla illum molestias sed accusantium repellat fuga facere ut? Qui explicabo velit quae consectetur officia facere modi nisi voluptas, sunt expedita neque iure ratione, ipsam facilis quia illum. Soluta inventore voluptate modi, ea aspernatur sit in!</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum, sunt! Rerum, ipsam magni, a amet ab obcaecati accusamus temporibus quod exercitationem dolores unde at cum quasi earum quidem recusandae labore officia sequi veniam culpa similique optio! Veniam architecto harum doloribus nam assumenda odio eligendi debitis earum natus atque voluptatibus excepturi perferendis ut tempora culpa, mollitia distinctio esse fugit? Laborum itaque ullam porro aliquam voluptatum voluptate saepe repellat consequuntur, placeat possimus quos minus maxime voluptates nobis.</p>
+            </div>
+            <div className="flex flex-col gap-3">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illo iusto laborum beatae inventore consectetur recusandae sunt repudiandae quae sit deleniti? Repudiandae qui totam beatae accusantium nemo quos ratione est? Molestiae perspiciatis ipsam suscipit placeat itaque velit nisi cumque nobis aliquid libero a, nulla reiciendis provident sint ipsum est ratione quam? Culpa, quisquam. Ad, ipsum? Voluptate corporis reiciendis, minus commodi, adipisci, inventore molestias sequi delectus sit voluptatem quibusdam. Maxime harum aspernatur quaerat, illum iste minima est quos error quidem, perferendis nisi!</p>
+                <p>Consectetur molestiae quia nesciunt impedit quis pariatur labore minus dignissimos esse cum optio illo repudiandae culpa ducimus perferendis rerum quisquam alias, maxime natus nulla. Dolore est cumque minima, neque laborum placeat dolorem omnis assumenda reprehenderit incidunt perspiciatis officiis ullam fugiat a deleniti dolorum consequatur consectetur id distinctio modi nisi molestiae itaque reiciendis magnam. In quod non itaque. Sunt assumenda nam delectus enim iusto deleniti ipsa neque alias ullam, dignissimos tempore laboriosam fuga corporis est dicta quibusdam soluta nobis doloribus repudiandae.</p>
+            </div>
+        </section>
+    )
+}
